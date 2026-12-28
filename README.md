@@ -90,5 +90,11 @@ This project provided practical experience with:
 - Developing a graphical application using Python and Tkinter.
 
 ---
+## Contributors
 
-**Developed as an Artificial Intelligence course project.**
+This project was collaboratively developed by:
+
+- **Nour T. Seif**
+- **Basmala Mohamed**
+
+**Developed as part of the Artificial Intelligence course at the Faculty of Computers and Artificial Intelligence, Cairo University.**
